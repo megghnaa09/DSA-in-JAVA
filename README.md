@@ -23,6 +23,7 @@
 | [0622-design-circular-queue](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0622-design-circular-queue) |
 | [0658-find-k-closest-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0912-sort-an-array) |
+| [0994-rotting-oranges](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0994-rotting-oranges) |
 | [1834-single-threaded-cpu](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/1834-single-threaded-cpu) |
 | [3046-split-the-array](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/3046-split-the-array) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -211,10 +212,12 @@
 | ------- |
 | [0100-same-tree](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0112-path-sum) |
+| [0994-rotting-oranges](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0085-maximal-rectangle) |
+| [0994-rotting-oranges](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0994-rotting-oranges) |
 ## Design
 |  |
 | ------- |
