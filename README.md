@@ -17,6 +17,7 @@
 | [0179-largest-number](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0518-coin-change-ii](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0518-coin-change-ii) |
@@ -153,6 +154,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0912-sort-an-array) |
@@ -183,6 +185,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0239-sliding-window-maximum) |
 | [0658-find-k-closest-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0658-find-k-closest-elements) |
 ## Tree
 |  |
@@ -250,6 +253,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0622-design-circular-queue) |
 | [0649-dota2-senate](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0649-dota2-senate) |
 ## Quickselect
@@ -295,4 +299,12 @@
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0938-range-sum-of-bst) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
