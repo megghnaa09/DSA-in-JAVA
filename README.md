@@ -22,6 +22,7 @@
 | [0347-top-k-frequent-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0518-coin-change-ii](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0518-coin-change-ii) |
 | [0622-design-circular-queue](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0622-design-circular-queue) |
+| [0643-maximum-average-subarray-i](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0994-rotting-oranges) |
@@ -186,6 +187,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0239-sliding-window-maximum) |
+| [0643-maximum-average-subarray-i](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/megghnaa09/DSA-in-JAVA/tree/master/0658-find-k-closest-elements) |
 ## Tree
 |  |
